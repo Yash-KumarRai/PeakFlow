@@ -63,7 +63,7 @@ B6 30 12:00 3 0 10 L
 
 Running it on this sample reports a peak of 170 students at 12:05 before scheduling and 110 after (a 35.3% reduction on this sample), by moving batch B2 five minutes earlier.
 
-<!-- Add a screenshot of your own run here: ![PeakFlow output](screenshot.png) -->
+<img width="1182" height="545" alt="peakflow_output" src="https://github.com/user-attachments/assets/5756cb85-796f-43cd-be3f-a666debe7c4e" />
 
 ## Limits and assumptions
 
